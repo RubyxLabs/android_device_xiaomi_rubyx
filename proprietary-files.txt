@@ -1223,7 +1223,6 @@ vendor/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc
 vendor/lib/arm.graphics-V1-ndk_platform.so
 vendor/lib/egl/egl.cfg
 vendor/lib64/arm.graphics-V1-ndk_platform.so
-vendor/lib64/egl/libGLES_mali.so
 vendor/lib64/egl/libGLES_meow.so
 vendor/lib64/egl/libMEOW_data.so
 vendor/lib64/egl/libMEOW_gift.so
@@ -1233,7 +1232,6 @@ vendor/lib64/hw/android.hardware.graphics.allocator@4.0-impl-mediatek.so
 vendor/lib64/hw/android.hardware.graphics.mapper@4.0-impl-mediatek.so
 vendor/lib64/hw/hwcomposer.mt6877.so
 vendor/lib64/hw/vendor.mediatek.hardware.pq@2.14-impl.so
-vendor/lib64/hw/vulkan.mali.so
 vendor/lib64/libaal_cust.so
 vendor/lib64/libaal_key.so
 vendor/lib64/libaal_mtk.so
@@ -1243,9 +1241,7 @@ vendor/lib64/libDefaultFpsActor.so
 vendor/lib64/libdre.so
 vendor/lib64/libFrameRecord.so
 vendor/lib64/libgamehdr.so
-vendor/lib64/libged.so
 vendor/lib64/libgpu_aux.so
-vendor/lib64/libgpud.so
 vendor/lib64/libgralloc_extra.so
 vendor/lib64/libgralloc_metadata.so
 vendor/lib64/libgralloctypes_mtk.so
@@ -1281,6 +1277,16 @@ vendor/lib64/vendor.mediatek.hardware.pq@2.6.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.7.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.8.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.9.so
+
+# Display (Mali) - from a34xdxx-user 15 AP3A.240905.015.A2 A346EXXSHGZK1 release-keys
+vendor/lib64/egl/libGLES_mali.so|d656ffff5ee803f81a099c08228b5b46cc1c92c7|3de5c0c25cf23c8e200be2ea85603e08d8eb09d2
+vendor/lib64/hw/vulkan.mali.so|549b0dfb8e280c3b267cbd429485ed7738bd366e
+vendor/lib64/libged.so|dbbef6385868e982f43306796d9a4410fc13e05a
+vendor/lib64/libgpud.so|f697a112938588447e7627dfa41c33cc5ca50b4c|2afc5a1d47a536c89102267fed1c13cbbc0bd4ed
+
+# Display (OpenCL)
+vendor/lib64/egl/libGLES_mali.so:vendor/lib64/egl/libGLES_ml32.so
+vendor/lib64/libgpud.so:vendor/lib64/libgp32.so
 
 # Display Configs
 vendor/etc/cust_color.xml

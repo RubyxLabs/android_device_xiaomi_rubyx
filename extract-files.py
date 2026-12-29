@@ -136,6 +136,21 @@ blob_fixups: blob_fixups_user_type = {
      'vendor/lib64/libcodec2_mtk_venc.so'): blob_fixup()
         .replace_needed('libformatter.so', 'libformatter_mtk.so'),
 
+    'vendor/lib64/egl/libGLES_mali.so': blob_fixup()
+        .binary_regex_replace(b'libladder.so\0', b'libauxfix.so\0')
+        .binary_regex_replace(b'graphics.common-V5-ndk.so\0', b'graphics.common-V7-ndk.so\0'),
+    'vendor/lib64/libgpud.so': blob_fixup()
+        .binary_regex_replace(b'graphics.common-V5-ndk.so\0', b'graphics.common-V7-ndk.so\0'),
+
+    # Camera OpenCL programs are precompiled for the r32p1 driver.
+    'vendor/lib64/egl/libGLES_ml32.so': blob_fixup()
+        .binary_regex_replace(b'libGLES_mali.so\0', b'libGLES_ml32.so\0')
+        .binary_regex_replace(b'libgpud.so\0', b'libgp32.so\0'),
+    'vendor/lib64/libgp32.so': blob_fixup()
+        .binary_regex_replace(b'libgpud.so\0', b'libgp32.so\0'),
+    'vendor/lib64/libOpenCL.so': blob_fixup()
+        .binary_regex_replace(b'libGLES_mali.so\0', b'libGLES_ml32.so\0'),
+
     'vendor/lib64/libmialgoengine.so': blob_fixup()
         .replace_needed('libutils.so', 'libutils_mtk.so'),
 
