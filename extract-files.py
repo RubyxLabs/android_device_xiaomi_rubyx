@@ -57,6 +57,8 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libavservices_minijail_vendor.so', 'libavservices_minijail.so'),
     'vendor/etc/init/android.hardware.neuralnetworks@1.3-service-mtk-neuron.rc': blob_fixup()
         .regex_replace('start', 'enable'),
+    'vendor/etc/init/init.cccimdinit.rc': blob_fixup()
+        .regex_replace(r'\nservice ccci3_mdinit [^\n]*(\n[ \t]+[^\n]*)*\n', ''),
     ('vendor/firmware/txpowerctrl_gl.cfg',
      'vendor/firmware/txpowerctrl_gl_u.cfg',
      'vendor/firmware/txpowerctrl_in.cfg',
