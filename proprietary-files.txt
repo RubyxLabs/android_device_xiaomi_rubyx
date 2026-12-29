@@ -1279,10 +1279,10 @@ vendor/lib64/vendor.mediatek.hardware.pq@2.8.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.9.so
 
 # Display (Mali) - from a34xdxx-user 15 AP3A.240905.015.A2 A346EXXSHGZK1 release-keys
-vendor/lib64/egl/libGLES_mali.so|d656ffff5ee803f81a099c08228b5b46cc1c92c7|3de5c0c25cf23c8e200be2ea85603e08d8eb09d2
-vendor/lib64/hw/vulkan.mali.so|549b0dfb8e280c3b267cbd429485ed7738bd366e
-vendor/lib64/libged.so|dbbef6385868e982f43306796d9a4410fc13e05a
-vendor/lib64/libgpud.so|f697a112938588447e7627dfa41c33cc5ca50b4c|2afc5a1d47a536c89102267fed1c13cbbc0bd4ed
+vendor/lib64/egl/libGLES_mali.so|20c4341f4b53683d529a5c61c9e9f4d1ccf6d207|6c5c0679a6daa65ba9615fe32e31515c671e9a8a
+vendor/lib64/hw/vulkan.mali.so|f317d4781c8090287cfb3d0de3ecff4521210b01
+vendor/lib64/libged.so|2c1be6ceb1209c2f61381420f47917666b577fd9
+vendor/lib64/libgpud.so|823e5305c6622af028bdd69cbe670bc245514a95|8c140e0c414859a250b5530ceed63b87b4ccdcbe
 
 # Display (OpenCL)
 vendor/lib64/egl/libGLES_mali.so:vendor/lib64/egl/libGLES_ml32.so
