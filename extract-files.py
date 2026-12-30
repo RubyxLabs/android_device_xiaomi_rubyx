@@ -54,7 +54,9 @@ blob_fixups: blob_fixups_user_type = {
     
     'vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b': blob_fixup()
         .add_needed('libstagefright_foundation-v33.so')
-        .replace_needed('libavservices_minijail_vendor.so', 'libavservices_minijail.so'),
+        .replace_needed('libavservices_minijail_vendor.so', 'libavservices_minijail.so')
+        # mov w0, #0x108 -> mov w0, #0x120
+        .binary_regex_replace(b'\x00\x21\x80\x52', b'\x00\x24\x80\x52'),
     'vendor/etc/init/android.hardware.neuralnetworks@1.3-service-mtk-neuron.rc': blob_fixup()
         .regex_replace('start', 'enable'),
     'vendor/etc/init/init.cccimdinit.rc': blob_fixup()
