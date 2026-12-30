@@ -1,2 +1,7 @@
+typeattribute hal_power_default mlstrustedsubject;
+
 # To access display idle state
 allow hal_power_default vendor_sysfs_display:file r_file_perms;
+
+allow hal_power_default self:capability sys_nice;
+allow hal_power_default { appdomain surfaceflinger system_server }:process { getsched setsched };
