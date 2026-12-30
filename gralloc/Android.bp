@@ -1,0 +1,35 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_defaults {
+    name: "gralloc_hidl_wrapper_defaults",
+    vendor: true,
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    shared_libs: [
+        "android.hardware.graphics.allocator-V2-ndk",
+        "android.hardware.graphics.mapper@4.0",
+        "libbinder_ndk",
+        "libcutils",
+        "libhidlbase",
+        "liblog",
+        "libutils",
+    ],
+}
+
+cc_library_shared {
+    name: "android.hardware.graphics.allocator@4.0-impl-mediatek",
+    defaults: ["gralloc_hidl_wrapper_defaults"],
+    srcs: ["Allocator.cpp"],
+    shared_libs: ["android.hardware.graphics.allocator@4.0"],
+}
+
+cc_library_shared {
+    name: "android.hardware.graphics.mapper@4.0-impl-mediatek",
+    defaults: ["gralloc_hidl_wrapper_defaults"],
+    srcs: ["Mapper.cpp"],
+    header_libs: ["libimapper_stablec"],
+    shared_libs: ["libgralloctypes"],
+}
