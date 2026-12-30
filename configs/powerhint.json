@@ -97,16 +97,6 @@
       "DefaultIndex": 15
     },
     {
-      "Name": "GPUSchedMode",
-      "Path": "/sys/devices/platform/13000000.mali/js_ctx_scheduling_mode",
-      "Values": [
-        "0",
-        "1"
-      ],
-      "DefaultIndex": 0,
-      "ResetOnInit": true
-    },
-    {
       "Name": "GPUSchedPeriod",
       "Path": "/sys/devices/platform/13000000.mali/js_scheduling_period",
       "Values": [
@@ -129,20 +119,6 @@
       ],
       "ResetOnInit": true,
       "DefaultIndex": 0
-    },
-    {
-      "Name": "GPUBlockBoost",
-      "Path": "/sys/kernel/ged/hal/gpu_boost_level",
-      "Values": [
-        "100",
-        "80",
-        "60",
-        "50",
-        "30",
-        "0"
-      ],
-      "ResetOnInit": true,
-      "DefaultIndex": 5
     },
     {
       "Name": "FGUclampMin",
@@ -248,50 +224,32 @@
     {
       "PowerHint": "INTERACTION",
       "Node": "CPULittleClusterMaxFreq",
-      "Duration": 800,
+      "Duration": 3000,
       "Value": "2000000"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPULittleClusterMinFreq",
-      "Duration": 800,
-      "Value": "1260000"
+      "Duration": 3000,
+      "Value": "1150000"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUBigClusterMaxFreq",
-      "Duration": 800,
+      "Duration": 3000,
       "Value": "2600000"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUBigClusterMinFreq",
-      "Duration": 800,
-      "Value": "1540000"
+      "Duration": 3000,
+      "Value": "1140000"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "TAUclampMin",
-      "Duration": 800,
-      "Value": "10"
-    },
-    {
-      "PowerHint": "INTERACTION",
-      "Node": "FGUclampMin",
-      "Duration": 800,
-      "Value": "30"
-    },
-    {
-      "PowerHint": "INTERACTION",
-      "Node": "DRAMOppMin",
-      "Duration": 800,
-      "Value": "0"
-    },
-    {
-      "PowerHint": "INTERACTION",
-      "Node": "GPUBlockBoost",
-      "Duration": 800,
-      "Value": "60"
+      "Duration": 3000,
+      "Value": "40"
     },
     {
       "PowerHint": "LAUNCH",
@@ -337,12 +295,6 @@
     },
     {
       "PowerHint": "LAUNCH",
-      "Node": "GPUBlockBoost",
-      "Duration": 2000,
-      "Value": "80"
-    },
-    {
-      "PowerHint": "LAUNCH",
       "Node": "SchedBoost",
       "Duration": 2000,
       "Value": "1"
@@ -370,12 +322,6 @@
       "Node": "GPUDVFSInterval",
       "Duration": 0,
       "Value": "16"
-    },
-    {
-      "PowerHint": "EXPENSIVE_RENDERING",
-      "Node": "GPUBlockBoost",
-      "Duration": 0,
-      "Value": "60"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
