@@ -139,7 +139,10 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/egl/libGLES_mali.so': blob_fixup()
         .binary_regex_replace(b'libladder.so\0', b'libauxfix.so\0')
         .binary_regex_replace(b'graphics.common-V5-ndk.so\0', b'graphics.common-V7-ndk.so\0'),
-    'vendor/lib64/libgpud.so': blob_fixup()
+    ('vendor/bin/hw/android.hardware.graphics.allocator-V2-service-mediatek',
+     'vendor/lib64/hw/android.hardware.graphics.allocator-V2-mediatek.so',
+     'vendor/lib64/hw/mapper.mediatek.so',
+     'vendor/lib64/libgpud.so'): blob_fixup()
         .binary_regex_replace(b'graphics.common-V5-ndk.so\0', b'graphics.common-V7-ndk.so\0'),
 
     # Camera OpenCL programs are precompiled for the r32p1 driver.

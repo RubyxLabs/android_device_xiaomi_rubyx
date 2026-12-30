@@ -1221,8 +1221,6 @@ vendor/lib64/egl/libMEOW_data.so
 vendor/lib64/egl/libMEOW_gift.so
 vendor/lib64/egl/libMEOW_qt.so
 vendor/lib64/egl/libMEOW_trace.so
-vendor/lib64/hw/android.hardware.graphics.allocator@4.0-impl-mediatek.so
-vendor/lib64/hw/android.hardware.graphics.mapper@4.0-impl-mediatek.so
 vendor/lib64/hw/hwcomposer.mt6877.so
 vendor/lib64/hw/vendor.mediatek.hardware.pq@2.14-impl.so
 vendor/lib64/libaal_cust.so
@@ -1235,9 +1233,6 @@ vendor/lib64/libdre.so
 vendor/lib64/libFrameRecord.so
 vendor/lib64/libgamehdr.so
 vendor/lib64/libgpu_aux.so
-vendor/lib64/libgralloc_extra.so
-vendor/lib64/libgralloc_metadata.so
-vendor/lib64/libgralloctypes_mtk.so
 vendor/lib64/libhdrvideo.so
 vendor/lib64/libion_mtk.so
 vendor/lib64/libion_ulit.so
@@ -1270,6 +1265,23 @@ vendor/lib64/vendor.mediatek.hardware.pq@2.6.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.7.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.8.so
 vendor/lib64/vendor.mediatek.hardware.pq@2.9.so
+
+# Display (Gralloc) - from a34xdxx-user 15 AP3A.240905.015.A2 A346EXXSHGZK1 release-keys
+vendor/bin/hw/android.hardware.graphics.allocator-V2-service-mediatek|bc9590e7f84b47a00e84ece29a6edb0bc53c6f30|0b89d458a2261d17fed1df66db161391b917add1
+vendor/etc/gralloc/cam.xml|38d3140fb1c1faecaffb30bcd2e2c28177bf8ab9
+vendor/etc/gralloc/dpu.xml|96bc2fa0aff5b838f5ff0780de03dffaf2d2187d
+vendor/etc/gralloc/dpu_aeu.xml|e8d574f08b52281c3186591771d423fbdec0e0d6
+vendor/etc/gralloc/gpu.xml|7bb49923b6773c75c906736d9f528c4c9aa48f74
+vendor/etc/gralloc/vpu.xml|85f81eee3f887a98d404e805d31f9dae7e8affdc
+vendor/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc|83ae5202259c2096f03cf4dca4c09097261efbfa
+vendor/etc/vintf/manifest/manifest_allocator.xml|9b76dea3c77d18a3d86a61a98576b3fb420ea096
+vendor/etc/vintf/manifest/mapper.mediatek.xml|4fdb0e542c7b1aac44d73425b4265f6501f58da4
+vendor/lib64/arm.graphics-V5-ndk.so|bfd15c1425144277a9473dce0b1f65cebac2dbfd
+vendor/lib64/hw/android.hardware.graphics.allocator-V2-mediatek.so|1a8edfbf7891dfc97544a48ffe070c70150a9793|51b57195a304da25251744de1e68e34ccb3bf687
+vendor/lib64/hw/mapper.mediatek.so|93fb75e3f0c7b829bb44e861e0f008c21c43a009|1eabbeb6c84085156ac8a259125e1583eb9dc0a8
+vendor/lib64/libgralloc_extra.so|b304bf2cc081015d3de79559c4d3e54419dcd5aa
+vendor/lib64/libgralloc_metadata.so|ca4da6108bd2afa3ff074e176f454328dcc326cc
+vendor/lib64/libgralloctypes_mtk.so|348037d48404f425fefbf622b353699bfde8539f
 
 # Display (Mali) - from a34xdxx-user 15 AP3A.240905.015.A2 A346EXXSHGZK1 release-keys
 vendor/lib64/egl/libGLES_mali.so|20c4341f4b53683d529a5c61c9e9f4d1ccf6d207|6c5c0679a6daa65ba9615fe32e31515c671e9a8a
