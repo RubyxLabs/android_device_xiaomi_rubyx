@@ -12,8 +12,5 @@ type vendor_dmabuf, fs_type;
 type vendor_fingerprint_data_file, data_file_type, file_type;
 type vendor_sysfs_fingerprint, fs_type, sysfs_type;
 
-# GPU
-type vendor_sysfs_gpu, fs_type, sysfs_type;
-
 # Touchscreen gesture sensors
 type vendor_sysfs_touch_gesture, fs_type, sysfs_type;
