@@ -5,3 +5,5 @@ allow vpud_native mtk_hal_c2:fd use;
 
 # Decoder input DMA buffers retain the allocating app's file credentials.
 allow vpud_native untrusted_app_all:fd use;
+allow vpud_native platform_app_all:fd use;
+allow vpud_native priv_app_all:fd use;
