@@ -80,6 +80,7 @@ ro.hardware.consumerir=common
 
 # Display
 debug.mediatek.appgamepq_compress=1
+debug.renderengine.backend=skiagl
 debug.sf.auto_latch_unsignaled=false
 debug.sf.disable_client_composition_cache=0
 debug.sf.enable_gl_backpressure=0
